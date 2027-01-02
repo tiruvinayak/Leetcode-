@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/tiruvinayak/Leetcode-/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/tiruvinayak/Leetcode-/tree/master/0013-roman-to-integer) |
 | [0268-missing-number](https://github.com/tiruvinayak/Leetcode-/tree/master/0268-missing-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tiruvinayak/Leetcode-/tree/master/1796-second-largest-digit-in-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/tiruvinayak/Leetcode-/tree/master/0013-roman-to-integer) |
 | [0125-valid-palindrome](https://github.com/tiruvinayak/Leetcode-/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/tiruvinayak/Leetcode-/tree/master/0344-reverse-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/tiruvinayak/Leetcode-/tree/master/1796-second-largest-digit-in-a-string) |
 ## Binary Search
 |  |
 | ------- |
